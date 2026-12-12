@@ -1,6 +1,6 @@
 # **Terminal Manager**
 
-Keep all your MetaTrader 5 terminals in one place. See which ones are running and where trading is enabled, and turn your Expert Advisor `.set` files into chart profiles that are ready to load.
+Keep all your MetaTrader 5 terminals in one place. See which ones are running and where trading is enabled, and hear about it on Telegram when a terminal stops or loses its connection.
 
 [**Download the latest version**](https://github.com/trendsurfers-software/terminal-manager/releases/latest) · [trendsurfers.io](https://trendsurfers.io/)
 
@@ -12,7 +12,7 @@ Keep all your MetaTrader 5 terminals in one place. See which ones are running an
 
 ## What it is
 
-**Terminal Manager** is a free Windows app for traders who run one or more MetaTrader 5 terminals. It finds the terminals on your computer, shows how each one is doing, and helps you put Expert Advisor settings onto your charts without clicking through every terminal by hand. It also keeps a record of what was deployed, where and when.
+**Terminal Manager** is a free Windows app for traders who run one or more MetaTrader 5 terminals. It finds the terminals on your computer, shows how each one is doing, and lets you start and stop them from one window. Version 1.1 is read-only: it does not change your strategies, charts, EA files or trading settings. It also keeps the record of what was deployed with earlier versions, where and when.
 
 Terminal Manager is free to use. Features that are free today may become paid in a future version; a feature that is free in the version you have installed stays free in that version.
 
@@ -23,11 +23,17 @@ Terminal Manager is free to use. Features that are free today may become paid in
 - **Tag your terminals.** Mark them "prop", "demo" or "VPS 2" and filter by tag.
 - **Start terminals automatically.** Switch on Autostart for the terminals you want. Terminal Manager opens them when it starts and tells you if one has stopped.
 - **Check the account.** Set the account a terminal should be using, and Terminal Manager tells you if it ever changes.
-- **Go from `.set` files to charts.** Add your `.set` files, pick the Expert Advisor, symbol and timeframe for each one (or set them for all files at once), and deploy them as a chart profile.
-- **Deploy with safety checks.** A deployment stops when a symbol does not exist at the terminal's broker, and you are warned about clashing magic numbers and before strategies are written to a live account. If a deployment cannot be finished, your profile is put back as it was.
-- **Back up and restore.** Every deployment keeps a backup of the whole profile, and you can restore one whenever you need to.
-- **Keep a history.** A record of every deployment: terminal, profile, Expert Advisor, symbol, timeframe and the `.set` file it came from.
+- **Hear about it on Telegram.** Optional, and off by default. Connect your own Telegram bot and Terminal Manager tells you when a terminal stops, runs again or loses its connection. You can also ask it for the status of your terminals.
+- **Look back at your history.** The record of deployments made with earlier versions: terminal, profile, Expert Advisor, symbol, timeframe and the `.set` file it came from.
 - **Light and dark themes**, your own time zone for every time shown, and an optional start with Windows.
+
+## Coming later
+
+These are not available in version 1.1, because it is read-only. We give no date for them. Charts you have already deployed stay on your terminals and keep running.
+
+- Turning your `.set` files into chart profiles and deploying them.
+- Deployment checks, such as a symbol that does not exist at the terminal's broker or clashing magic numbers.
+- Backing up and restoring a profile.
 
 ## Screenshots
 
@@ -43,12 +49,12 @@ Terminal Manager is free to use. Features that are free today may become paid in
 
 <p align="center">
   <img src="pictures/add-strategies.png" alt="Add strategies page with three .set files and their Expert Advisor, symbol and timeframe" width="860"/>
-  <br/><em>Add strategies: choose the Expert Advisor, symbol and timeframe for each .set file, then deploy</em>
+  <br/><em>Add strategies (coming later, not available in version 1.1): choose the Expert Advisor, symbol and timeframe for each .set file</em>
 </p>
 
 <p align="center">
   <img src="pictures/history.png" alt="Deployment history listing time, terminal, profile, Expert Advisor, symbol and timeframe" width="860"/>
-  <br/><em>History: what was deployed, where and when</em>
+  <br/><em>History: what was deployed with earlier versions, where and when</em>
 </p>
 
 <p align="center">
